@@ -4,7 +4,7 @@ A complete full-stack authentication system built with Next.js (App Router), Mon
 
 ## Live URL
 
-`https://your-deployment-url.vercel.app` _(replace with your deployed URL)_
+`https://f3b1n-nextjs-auth-system.vercel.app/`
 
 ## Features
 
